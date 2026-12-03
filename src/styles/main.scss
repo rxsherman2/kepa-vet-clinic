@@ -1,0 +1,64 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+:root {
+  --font-display: #{$font-display};
+}
+
+body {
+  margin: 0;
+  font-family: $font-body;
+  color: $ink;
+  background: $paper;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-display;
+  letter-spacing: -0.02em;
+}
+
+:focus-visible {
+  outline: 3px solid $focus;
+  outline-offset: 3px;
+}
+
+// Hero: dog photo with a teal scrim so the text stays readable
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+
+  &__scrim {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(0deg, rgba($ink, 0.85), rgba($ink, 0.45));
+
+    @include up('md') {
+      background: linear-gradient(100deg, rgba($ink, 0.92) 15%, rgba($ink, 0.35) 70%, transparent);
+    }
+  }
+}
+
+// Accordion: height animation without JS measurements (grid 0fr -> 1fr)
+.accordion {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+
+  &[data-open='true'] {
+    grid-template-rows: 1fr;
+  }
+
+  &__inner {
+    overflow: hidden;
+    min-height: 0;
+  }
+
+  @include reduced-motion {
+    transition: none;
+  }
+}

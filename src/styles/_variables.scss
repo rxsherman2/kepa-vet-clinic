@@ -1,0 +1,11 @@
+// Design tokens (SCSS variables are compiled away; Tailwind handles utilities)
+$ink: #042f2e;        // teal-950
+$paper: #fafaf9;      // stone-50
+$focus: #fcd34d;      // amber-300
+$font-display: 'Bricolage Grotesque', 'Segoe UI', sans-serif;
+$font-body: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+$breakpoints: (
+  'md': 768px,
+  'lg': 1024px,
+);
