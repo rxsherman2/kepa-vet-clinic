@@ -17,7 +17,8 @@ export const services: Service[] = [
     'Scaling, polishing and extractions.',
     'Dental cleaning is done under anaesthesia so we can treat the whole mouth safely. Pre-anaesthetic blood tests are recommended and priced separately.',
     ['Ultrasonic scaling and polishing', 'Dental X-ray if needed', 'Aftercare advice'], 120, true, 90, 'tooth'),
-  new Service('surgery', 'Surgery',
+  
+    new Service('surgery', 'Surgery',
     'Spay, neuter and soft-tissue surgery.',
     'Planned operations with monitored anaesthesia and pain control. The final price depends on the pet’s weight and the type of procedure.',
     ['Pre-operative exam', 'Anaesthesia monitoring', 'Pain relief and a check after 10 days'], 150, true, 120, 'scissors'),
